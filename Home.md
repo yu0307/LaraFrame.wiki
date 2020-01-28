@@ -1,3 +1,5 @@
+# Preface
+
 I've always wanted to build a framework for Laravel to ease the pain of reusing a lot of the components when building a website. Therefore, I put together this framework during my several projects and included some features that most people found repetitive when building a web application. 
 
 I'm pretty excited about this framework. It provides some of the most wanted features(In my own opinion) that Laravel is lacking of. I am not really a fan of WordPress nowadays, but I do like the theme options. So I build that into this framework, and people can choose theme between projects. I also packed many useful JS libraries into the framework for various occasions. Nevertheless, many controls and layouts were built into blade directives since they were used pretty often. 
