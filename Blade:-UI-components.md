@@ -1,5 +1,7 @@
 ## 1. Date picker:
-Blade template file: /views/components/form/DatePicker.blade.php
+A built-in date selector control, can be easily inserted into a form.
+
+**Blade template file**: /views/components/form/DatePicker.blade.php
 ### usage:
 ```
 @feDatePicker([
@@ -11,7 +13,9 @@ Blade template file: /views/components/form/DatePicker.blade.php
 ```
 
 ## 2. File Uploader:
-Blade template file: /views/components/FileUpload.blade.php
+Insert a uploader interface for user to process uploads.
+
+**Blade template file**: /views/components/FileUpload.blade.php
 ### usage:
 ```
 @fefileupload([
@@ -32,7 +36,9 @@ Blade template file: /views/components/FileUpload.blade.php
 Initially, files are stored at "storage/LF_FilesUpload/"
 
 ## 3. Datatable:
-Blade template file: /views/components/DataTable.blade.php
+A one stop-shop table control that renders html tables with filters, ajax data source, row-highlights, etc. This control uses a third-party plugin called DataTables. For more information, please visit [DataTables Official website](https://datatables.net).
+
+**Blade template file**: /views/components/DataTable.blade.php
 ### usage:
 ```
 @feDataTable([
@@ -55,7 +61,9 @@ html contents...
 | tableData| json | Initial table data. |
 
 ## 4. Navigation Menu:
-Blade template file: /views/components/sidebarMenu.blade.php
+Adding menus to the navigation bar.
+
+**Blade template file**: /views/components/sidebarMenu.blade.php
 ### usage:
 ```
 @fesidebarMenu([
@@ -72,7 +80,9 @@ Blade template file: /views/components/sidebarMenu.blade.php
 | icon | string | fontawesome icon name without "fa". For a list of all icons, please [visit fontawesome](https://fontawesome.com/v4.7.0/icons/) |
 
 ## 5. Notes control:
-Blade template file: /views/components/Notes.blade.php
+A complete note pad control with interface is available to be inserted anywhere on the page.
+
+**Blade template file**: /views/components/Notes.blade.php
 ### usage:
 ```
 @fenotes([
